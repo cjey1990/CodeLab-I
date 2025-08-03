@@ -4,7 +4,7 @@
 
 using namespace std;
 
-
+// Converts a string to lowercase for case-insensitive comparison
 string toLower(string str) {
     transform(str.begin(), str.end(), str.begin(), ::tolower);
     return str;
